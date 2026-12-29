@@ -1,0 +1,85 @@
+
+.ui-section {
+  background: #ffffff;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.ui-section h2 {
+  color: #183153;
+  margin-bottom: 12px;
+}
+
+.ui-section form {
+  display: grid;
+  gap: 12px;
+  max-width: 600px;
+  margin: 20px 0;
+}
+
+.ui-section input,
+.ui-section select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5dce5;
+  border-radius: 7px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.ui-section button {
+  background: #2457a7;
+  color: white;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.ui-section button:hover {
+  background: #183f80;
+}
+
+.ui-card {
+  background: #f7f9fc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+.ui-error {
+  color: #d93025;
+}
+
+.ui-table-wrapper {
+  overflow-x: auto;
+}
+
+.ui-section table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ui-section th,
+.ui-section td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px;
+  text-align: left;
+}
+
+.history-item {
+  padding: 12px;
+  border-left: 3px solid #2457a7;
+  margin: 10px 0;
+  background: #f7f9fc;
+}
+
+.history-item small {
+  display: block;
+  color: #64748b;
+  margin-top: 5px;
+}
